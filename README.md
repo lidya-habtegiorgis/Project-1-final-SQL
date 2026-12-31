@@ -1,87 +1,13 @@
 # Project-1-final-SQL
-)    Build a program that:
-# •    Displays a list of snacks and drinks with item numbers and prices.
-# •    Ask the user to choose items by number in a loop.
-# •    Keeps track of selected items and their prices.
-# •    Ends when the user types “done”.
-# •    Finally prints a receipt showing: List of selected items with prices and total cost
-#optional make the program able to choose more than 1 qauntity in item number 
 
+Capstone Project — DVD Rental Database
 
+Section 1: DDL and DML (Scenario-Based) Scenario 1: A new customer walks into the store to rent a movie. You need to capture all the necessary information.
+1. Write the DDL to create a new temporary table called new_customer with appropriate fields (first_name, last_name, email, address_id, active, etc.).
+2. Insert a record for the new customer into the new_customer table.
+3. Insert the customer into the main customer table based on the record in new_customer. Simulate a new rental: Insert a new record into the rental table for this customer, including rental date, inventory_id (assume it's available), and staff_id.
 
+Insert a corresponding payment record into the payment table for this rental, recording the amount and payment date.
+Scenario 2: A new film is released and needs to be added to the system.
 
-# 2)    Write a program that:
-# •    Has a predefined dictionary of groceries with prices.
-# •    Lets the user “add” items by typing their names.
-# •    For each valid item, asks for the quantity.
-# •    Keeps adding to the cart until the user types "checkout".
-# •    Displays a final bill: each item, quantity, subtotal, and total.
-
-
-
-
-# 3)    Build a to-do list manager that
-# •    Allows users to add tasks with priorities (e.g., "Buy milk - high").
-# •    Lets them view the current list, delete tasks by number, and mark tasks as complete.
-# •    Keeps looping until the user types “exit”.
-# •    Shows a summary at the end: number of completed tasks vs pending.
-
-
-# 4) Movie Ticket Booking Simulation
-
-# Simulate a movie theater booking system that:Shows a list of available movie titles, showtimes, and seat prices.
-# Asks the user to choose a movie and number of tickets.
-# Confirms total price and asks if they want to book another movie.
-# Ends when they say “no” and displays total bookings and cost.
-
-
-# 5) Create a basic quiz game that:
-
-# Contains a list of 5–10 questions stored in a dictionary (or list of dictionaries [{}, {}] ).
-# Ask the user each question and records their answers.
-# At the end, displays:
-# The user’s score (e.g., 7/10)
-# Correct answers for any questions they got wrong
-
-
-
-
-# 6). You receive log records:
-# logs = [
-#    {"user": "alice", "action": "login"},
-#    {"user": "bob", "action": "login"},
-#    {"user": "alice", "action": "purchase"},
-#    {"user": "", "action": "login"},
-#    {"user": "charlie", "action": None},
-#    {"user": "bob", "action": "logout"}
-# ]
-
-# Build a program that:
-
-# Remove invalid records where: 
-# user is empty OR 
-# action is missing (None) 
-# Count actions per user (dictionary) 
-# Count frequency of each action (dictionary)
-# Cleaned record count 
-# User activity summary 
-# Most common action
-
-
-
-# Expected Output
-# Cleaned Records: 4
-
-# User Activity:
-# {
-#    "alice": 2,
-#    "bob": 2,
-#    "charlie": 0
-# }
-
-# Action Counts:
-# {
-#    "login": 2,
-#    "purchase": 1,
-#    "logout": 1
-# }
+Create a temporary table new_film with fields such as title, description, release_year, language_id, rental_duration, rental_rate, length, replacement_cost, and rating. Insert a record for the new film into new_film table. Insert the new film into the main film table using the data from new_film. Add inventory: Insert 3 available copies of this new film into the inventory table.
